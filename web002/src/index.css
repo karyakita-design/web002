@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  /* Palette tokens — Atlas Belajar Cartographic System */
+  --laut-dalam: #12355b;
+  --laut-dalam-muted: #395575;
+  --laut-dalam-soft: rgba(18, 53, 91, 0.14);
+  --laguna: #1f8a8a;
+  --laguna-dark: #156969;
+  --laguna-soft: #d5ecec;
+  --air-dangkal: #e6f2f3;
+  --air-dangkal-deep: #d8eaec;
+  --fajar: #ffb703;
+  --fajar-soft: #fff4d2;
+  --karang: #e4572e;
+  --karang-dark: #b33816;
+  --karang-soft: #fdebe5;
+  --pasir: #f7f3ea;
+  --pasir-border: rgba(18, 53, 91, 0.12);
+  --permukaan-putih: #ffffff;
+
+  /* Typography tokens */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Elevation — strictly reserved for floating elements (menus, modals, toasts, popovers) */
+  --shadow-float: 0 12px 30px -8px rgba(18, 53, 91, 0.18), 0 4px 10px -4px rgba(18, 53, 91, 0.08);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--laut-dalam);
+    background-color: var(--air-dangkal);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--air-dangkal);
+    color: var(--laut-dalam);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    color: var(--laut-dalam);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  a, button, input, select, textarea, [tabindex] {
+    outline-color: var(--laguna-dark);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--laguna-dark);
+    outline-offset: 2px;
+  }
+}
+
+/* Tabular figures utility */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Measure cap for comfortable reading (max 70ch) */
+.prose-measure {
+  max-width: 68ch;
+}
+
+/* Hero expedition dashed route: single main load animation */
+@keyframes drawExpeditionRoute {
+  from {
+    stroke-dashoffset: 960;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.hero-route-animate {
+  stroke-dasharray: 960;
+  stroke-dashoffset: 960;
+  animation: drawExpeditionRoute 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards;
+}
+
+/* Subtle nautical coordinate grid strictly for cartography canvas */
+.chart-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(18, 53, 91, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 53, 91, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Respect prefers-reduced-motion AND user Data Saver mode */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-route-animate {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.data-saver-mode .hero-route-animate {
+  animation: none;
+  stroke-dashoffset: 0;
+}
+
+.data-saver-mode .contour-decorative {
+  display: none;
+}

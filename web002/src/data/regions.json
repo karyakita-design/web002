@@ -1,0 +1,697 @@
+{
+  "heroRoutePath": "M 122 252 C 205 182, 268 152, 344 166 C 420 180, 466 266, 548 228",
+  "regions": [
+    {
+      "slug": "matematika",
+      "name": "Matematika",
+      "nameEn": "Mathematics",
+      "archipelagoName": "Kepulauan Matematika",
+      "archipelagoNameEn": "Mathematics Archipelago",
+      "shortSummary": "Pecahan, aljabar, geometri, fungsi kuadrat, hingga peluang dengan latihan bertahap.",
+      "shortSummaryEn": "Fractions, algebra, geometry, quadratic functions, and probability with guided practice.",
+      "grades": ["SMP", "SMA"],
+      "gradeLabel": "Kelas 7–12",
+      "gradeLabelEn": "Grades 7–12",
+      "topicCount": 18,
+      "estimatedHours": 14,
+      "coordinates": "06°12'S · 106°48'E",
+      "heroFeatured": true,
+      "heroPos": { "x": 122, "y": 252 },
+      "islandShape": "archipelago-west",
+      "cardCornerStyle": "organic-a",
+      "cardSurface": "pasir",
+      "prerequisitesSummary": "Operasi hitung bilangan bulat dasar.",
+      "prerequisitesSummaryEn": "Basic integer arithmetic.",
+      "topics": [
+        {
+          "id": "pecahan-perbandingan",
+          "title": "Pecahan & Perbandingan Senilai",
+          "titleEn": "Fractions & Equivalent Ratios",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 7",
+          "minutes": 12,
+          "prerequisiteIds": [],
+          "mapPos": { "x": 115, "y": 230 },
+          "summary": "Memahami nilai pecahan secara visual, menyamakan penyebut, dan menerapkannya pada skala peta.",
+          "summaryEn": "Understand fractions visually, align denominators, and apply ratios to map scales.",
+          "videoDuration": "04:15",
+          "keyConcepts": [
+            "Pecahan senilai terbentuk ketika pembilang dan penyebut dikali atau dibagi bilangan yang sama (bukan nol).",
+            "Untuk menjumlahkan pecahan berbeda penyebut, samakan penyebut ke kelipatan persekutuan terkecil (KPK).",
+            "Skala peta 1 : 50.000 berarti 1 cm pada peta mewakili 50.000 cm (500 m) jarak sebenarnya."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Sebuah layar kapal terbagi 8 bagian sama besar dan 6 bagian telah dicat biru. Bentuk pecahan paling sederhana dari bagian yang dicat adalah...",
+              "hint": "Bagi pembilang (6) dan penyebut (8) dengan faktor persekutuan terbesarnya, yaitu 2.",
+              "answer": "3/4"
+            },
+            {
+              "prompt": "Hitung hasil 1/3 + 1/6 dengan menyamakan penyebut ke 6.",
+              "hint": "Ubah 1/3 menjadi 2/6 terlebih dahulu, lalu jumlahkan 2/6 + 1/6 = 3/6.",
+              "answer": "1/2"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mtk-1-q1",
+              "question": "Manakah pecahan yang senilai dengan 3/4?",
+              "options": ["6/10", "9/12", "12/18", "8/10"],
+              "correctIndex": 1,
+              "explanation": "Pembilang 3 × 3 = 9 dan penyebut 4 × 3 = 12, sehingga 3/4 senilai dengan 9/12."
+            },
+            {
+              "id": "mtk-1-q2",
+              "question": "Hasil penjumlahan 2/5 + 3/10 adalah...",
+              "options": ["5/15", "5/10", "7/10", "9/10"],
+              "correctIndex": 2,
+              "explanation": "Ubah 2/5 menjadi 4/10, lalu 4/10 + 3/10 = 7/10."
+            },
+            {
+              "id": "mtk-1-q3",
+              "question": "Jarak dua pulau di peta berskala 1 : 200.000 adalah 4 cm. Berapa km jarak sebenarnya?",
+              "options": ["2 km", "4 km", "8 km", "20 km"],
+              "correctIndex": 2,
+              "explanation": "4 cm × 200.000 = 800.000 cm = 8.000 m = 8 km."
+            }
+          ]
+        },
+        {
+          "id": "persamaan-linear",
+          "title": "Persamaan Linear Satu Variabel",
+          "titleEn": "Single-Variable Linear Equations",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 7–8",
+          "minutes": 15,
+          "prerequisiteIds": ["pecahan-perbandingan"],
+          "mapPos": { "x": 270, "y": 150 },
+          "summary": "Menjaga keseimbangan dua ruas persamaan untuk menemukan nilai variabel yang belum diketahui.",
+          "summaryEn": "Keep both sides of an equation balanced to solve for unknown variables.",
+          "videoDuration": "05:05",
+          "keyConcepts": [
+            "Bayangkan persamaan seperti neraca seimbang: operasi yang dilakukan di ruas kiri harus sama dengan ruas kanan.",
+            "Kumpulkan suku bervariabel di satu ruas dan konstanta di ruas lainnya.",
+            "Selalu uji kembali nilai variabel ke persamaan awal untuk memastikan ketepatan jawaban."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Selesaikan 2x + 5 = 17. Berapa nilai x?",
+              "hint": "Kurangi kedua ruas dengan 5 agar menjadi 2x = 12, lalu bagi kedua ruas dengan 2.",
+              "answer": "6"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mtk-2-q1",
+              "question": "Jika 3x - 4 = 11, maka nilai x adalah...",
+              "options": ["3", "5", "7", "15"],
+              "correctIndex": 1,
+              "explanation": "Tambahkan 4 di kedua ruas: 3x = 15, sehingga x = 15 ÷ 3 = 5."
+            },
+            {
+              "id": "mtk-2-q2",
+              "question": "Sebuah perahu menempuh (2t + 3) km dalam t jam. Jika jaraknya 19 km, berapa jam waktu tempuhnya?",
+              "options": ["6 jam", "7 jam", "8 jam", "9 jam"],
+              "correctIndex": 2,
+              "explanation": "2t + 3 = 19 → 2t = 16 → t = 8 jam."
+            },
+            {
+              "id": "mtk-2-q3",
+              "question": "Nilai y yang memenuhi 5(y - 2) = 20 adalah...",
+              "options": ["4", "6", "8", "10"],
+              "correctIndex": 1,
+              "explanation": "Bagi kedua ruas dengan 5: y - 2 = 4, lalu tambah 2 sehingga y = 6."
+            }
+          ]
+        },
+        {
+          "id": "teorema-pythagoras",
+          "title": "Teorema Pythagoras & Jarak",
+          "titleEn": "Pythagorean Theorem & Distance",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 8",
+          "minutes": 14,
+          "prerequisiteIds": ["persamaan-linear"],
+          "mapPos": { "x": 430, "y": 215 },
+          "summary": "Menghitung lintasan terpendek antar titik koordinat menggunakan hubungan sisi segitiga siku-siku.",
+          "summaryEn": "Calculate shortest paths between coordinate points using right-triangle geometry.",
+          "videoDuration": "04:40",
+          "keyConcepts": [
+            "Pada segitiga siku-siku, kuadrat sisi miring (hipotenusa c) sama dengan jumlah kuadrat dua sisi tegaknya: a² + b² = c².",
+            "Tripel Pythagoras populer untuk hitungan cepat: (3, 4, 5), (5, 12, 13), dan (8, 15, 17).",
+            "Digunakan langsung untuk menghitung jarak diagonal antara dua koordinat di bidang kartesius."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Kapal berlayar 6 km ke timur lalu 8 km ke utara. Berapa jarak lurus dari pelabuhan awal?",
+              "hint": "Gunakan c = √(6² + 8²) = √(36 + 64).",
+              "answer": "10 km"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mtk-3-q1",
+              "question": "Sebuah segitiga siku-siku memiliki sisi tegak 5 cm dan 12 cm. Panjang sisi miringnya adalah...",
+              "options": ["13 cm", "15 cm", "17 cm", "19 cm"],
+              "correctIndex": 0,
+              "explanation": "5² + 12² = 25 + 144 = 169, dan √169 = 13 cm."
+            },
+            {
+              "id": "mtk-3-q2",
+              "question": "Manakah kelompok bilangan berikut yang merupakan tripel Pythagoras?",
+              "options": ["4, 5, 6", "6, 8, 10", "5, 8, 10", "7, 9, 12"],
+              "correctIndex": 1,
+              "explanation": "6² + 8² = 36 + 64 = 100 = 10²."
+            },
+            {
+              "id": "mtk-3-q3",
+              "question": "Sisi miring segitiga siku-siku adalah 15 cm dan salah satu sisi tegaknya 9 cm. Panjang sisi tegak lainnya adalah...",
+              "options": ["8 cm", "10 cm", "12 cm", "14 cm"],
+              "correctIndex": 2,
+              "explanation": "b² = 15² - 9² = 225 - 81 = 144, sehingga b = 12 cm."
+            }
+          ]
+        },
+        {
+          "id": "fungsi-kuadrat",
+          "title": "Fungsi Kuadrat & Parabola",
+          "titleEn": "Quadratic Functions & Parabolas",
+          "grade": "SMA",
+          "gradeDetail": "Kelas 10",
+          "minutes": 18,
+          "prerequisiteIds": ["teorema-pythagoras"],
+          "mapPos": { "x": 580, "y": 135 },
+          "summary": "Membaca kurva parabola, sumbu simetri, dan titik puncak untuk memodelkan gerak dan optimasi.",
+          "summaryEn": "Read parabolic curves, symmetry axes, and vertices to model motion and optimization.",
+          "videoDuration": "06:10",
+          "keyConcepts": [
+            "Bentuk umum f(x) = ax² + bx + c dengan a ≠ 0. Jika a > 0 kurva terbuka ke atas; jika a < 0 terbuka ke bawah.",
+            "Sumbu simetri berada di x = -b / (2a).",
+            "Diskriminan D = b² - 4ac menentukan jumlah titik potong kurva terhadap sumbu x."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Tentukan sumbu simetri dari f(x) = x² - 6x + 5.",
+              "hint": "Nilai a = 1 dan b = -6. Masukkan ke rumus x = -b / (2a).",
+              "answer": "x = 3"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "mtk-4-q1",
+              "question": "Sumbu simetri dari fungsi f(x) = x² - 8x + 12 adalah...",
+              "options": ["x = -4", "x = 2", "x = 4", "x = 8"],
+              "correctIndex": 2,
+              "explanation": "x = -(-8) / (2 × 1) = 8 / 2 = 4."
+            },
+            {
+              "id": "mtk-4-q2",
+              "question": "Grafik f(x) = -2x² + 4x + 1 terbuka ke arah...",
+              "options": ["Atas", "Bawah", "Kanan", "Kiri"],
+              "correctIndex": 1,
+              "explanation": "Karena koefisien a = -2 bernilai negatif (a < 0), parabola terbuka ke bawah."
+            },
+            {
+              "id": "mtk-4-q3",
+              "question": "Nilai diskriminan D untuk x² - 4x + 4 = 0 adalah...",
+              "options": ["0", "4", "8", "16"],
+              "correctIndex": 0,
+              "explanation": "D = (-4)² - 4(1)(4) = 16 - 16 = 0, artinya parabola menyinggung sumbu x di satu titik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ipa",
+      "name": "IPA",
+      "nameEn": "Science",
+      "archipelagoName": "Kepulauan IPA",
+      "archipelagoNameEn": "Science Archipelago",
+      "shortSummary": "Fisika gerak, suhu dan kalor, jaring ekosistem, struktur sel, hingga reaksi kimia dasar.",
+      "shortSummaryEn": "Kinematics, heat, ecosystems, cellular structure, and foundational chemical reactions.",
+      "grades": ["SMP", "SMA"],
+      "gradeLabel": "Kelas 7–12",
+      "gradeLabelEn": "Grades 7–12",
+      "topicCount": 16,
+      "estimatedHours": 12,
+      "coordinates": "03°35'S · 114°35'E",
+      "heroFeatured": true,
+      "heroPos": { "x": 344, "y": 166 },
+      "islandShape": "archipelago-north",
+      "cardCornerStyle": "organic-b",
+      "cardSurface": "putih",
+      "prerequisitesSummary": "Pengukuran satuan baku (SI) dan membaca grafik sederhana.",
+      "prerequisitesSummaryEn": "Standard SI measurement and reading simple charts.",
+      "topics": [
+        {
+          "id": "gerak-kecepatan",
+          "title": "Gerak Lurus & Kecepatan",
+          "titleEn": "Linear Motion & Velocity",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 8",
+          "minutes": 13,
+          "prerequisiteIds": [],
+          "mapPos": { "x": 125, "y": 205 },
+          "summary": "Membedakan jarak dan perpindahan, serta membaca grafik gerak lurus beraturan (GLB).",
+          "summaryEn": "Distinguish distance from displacement and read constant-velocity motion graphs.",
+          "videoDuration": "04:50",
+          "keyConcepts": [
+            "Jarak adalah panjang seluruh lintasan (besaran skalar), sedangkan perpindahan adalah perubahan posisi dari awal ke akhir (vektor).",
+            "Kecepatan rata-rata dirumuskan v = s / t dalam satuan m/s atau km/jam.",
+            "Pada grafik jarak terhadap waktu (s–t), kemiringan garis menunjukkan besar kecepatan benda."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Sebuah sepeda menempuh jarak 300 meter dalam 60 detik. Berapa kelajuannya dalam m/s?",
+              "hint": "Bagi jarak (300 m) dengan waktu (60 s).",
+              "answer": "5 m/s"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ipa-1-q1",
+              "question": "Benda bergerak 40 m ke timur lalu berbalik 15 m ke barat. Besar perpindahannya adalah...",
+              "options": ["25 m ke timur", "55 m ke timur", "25 m ke barat", "15 m ke timur"],
+              "correctIndex": 0,
+              "explanation": "Perpindahan memperhitungkan arah: 40 m - 15 m = 25 m ke arah timur."
+            },
+            {
+              "id": "ipa-1-q2",
+              "question": "Kereta melaju konstan 72 km/jam. Nilai ini setara dengan...",
+              "options": ["10 m/s", "15 m/s", "20 m/s", "25 m/s"],
+              "correctIndex": 2,
+              "explanation": "72.000 meter dibagi 3.600 detik = 20 m/s."
+            },
+            {
+              "id": "ipa-1-q3",
+              "question": "Jika grafik s–t berupa garis lurus horizontal (mendatar), artinya benda sedang...",
+              "options": ["Dipercepat", "Bergerak konstan", "Diam", "Berbalik arah"],
+              "correctIndex": 2,
+              "explanation": "Posisi s tidak berubah seiring bertambahnya waktu t, berarti benda diam."
+            }
+          ]
+        },
+        {
+          "id": "ekosistem-rantai-makanan",
+          "title": "Ekosistem & Aliran Energi",
+          "titleEn": "Ecosystems & Energy Flow",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 7",
+          "minutes": 11,
+          "prerequisiteIds": ["gerak-kecepatan"],
+          "mapPos": { "x": 310, "y": 145 },
+          "summary": "Melacak perpindahan energi dari produsen ke konsumen dan peran pengurai di laut maupun darat.",
+          "summaryEn": "Trace energy transfer from producers to consumers and decomposers across marine and land ecosystems.",
+          "videoDuration": "04:20",
+          "keyConcepts": [
+            "Produsen (tumbuhan hijau, fitoplankton) mengubah energi cahaya menjadi energi kimia lewat fotosintesis.",
+            "Hanya sekitar 10% energi yang diteruskan ke tingkat trofik berikutnya; sisanya dilepas sebagai panas metabolisme.",
+            "Pengurai (bakteri dan jamur) mengembalikan unsur hara ke tanah dan perairan."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Dalam rantai makanan laut: Fitoplankton → Zooplankton → Ikan kecil → Tuna. Siapakah produsen utamanya?",
+              "hint": "Cari organisme yang mampu melakukan fotosintesis sendiri.",
+              "answer": "Fitoplankton"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ipa-2-q1",
+              "question": "Organisme yang menempati tingkat trofik pertama dalam ekosistem padang rumput adalah...",
+              "options": ["Belalang", "Rumput", "Katak", "Jamur"],
+              "correctIndex": 1,
+              "explanation": "Rumput merupakan produsen autotrof yang membuat makanannya sendiri lewat fotosintesis."
+            },
+            {
+              "id": "ipa-2-q2",
+              "question": "Jika produsen menyimpan 10.000 kkal energi, perkiraan energi yang sampai ke konsumen tingkat I adalah...",
+              "options": ["100 kkal", "1.000 kkal", "5.000 kkal", "9.000 kkal"],
+              "correctIndex": 1,
+              "explanation": "Sesuai hukum 10% energi trofik, 10% × 10.000 kkal = 1.000 kkal."
+            },
+            {
+              "id": "ipa-2-q3",
+              "question": "Peran utama bakteri pengurai dalam ekosistem adalah...",
+              "options": ["Memangsa konsumen puncak", "Menghasilkan oksigen utama", "Menguraikan bahan organik menjadi mineral", "Menghambat fotosintesis"],
+              "correctIndex": 2,
+              "explanation": "Pengurai memecah sisa makhluk hidup menjadi zat anorganik yang dapat diserap kembali oleh produsen."
+            }
+          ]
+        },
+        {
+          "id": "stoikiometri-dasar",
+          "title": "Persamaan Reaksi & Mol",
+          "titleEn": "Chemical Equations & Moles",
+          "grade": "SMA",
+          "gradeDetail": "Kelas 10",
+          "minutes": 16,
+          "prerequisiteIds": ["ekosistem-rantai-makanan"],
+          "mapPos": { "x": 510, "y": 195 },
+          "summary": "Menyetarakan jumlah atom di kedua sisi reaksi kimia dan menghitung massa zat dengan konsep mol.",
+          "summaryEn": "Balance atoms across chemical reactions and calculate substance mass using the mole concept.",
+          "videoDuration": "05:35",
+          "keyConcepts": [
+            "Hukum Kekekalan Massa (Lavoisier): jumlah atom tiap unsur sebelum dan sesudah reaksi harus sama.",
+            "1 mol zat mengandung 6,02 × 10²³ partikel (bilangan Avogadro).",
+            "Hubungan dasar: mol (n) = massa (gram) / massa molar (Mr)."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Setarakan reaksi pembentukan air: __ H₂ + O₂ → __ H₂O. Berapa koefisien H₂ dan H₂O?",
+              "hint": "Di ruas kiri ada 2 atom O, jadi kita butuh 2 molekul H₂O di ruas kanan.",
+              "answer": "2 dan 2"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ipa-3-q1",
+              "question": "Koefisien setara untuk reaksi N₂ + 3H₂ → ... NH₃ adalah...",
+              "options": ["1", "2", "3", "4"],
+              "correctIndex": 1,
+              "explanation": "Ruas kiri memiliki 2 atom N dan 6 atom H, sehingga ruas kanan membutuhkan 2 molekul NH₃."
+            },
+            {
+              "id": "ipa-3-q2",
+              "question": "Berapa mol air (Mr = 18 g/mol) yang terdapat dalam 36 gram air?",
+              "options": ["0,5 mol", "1 mol", "2 mol", "3 mol"],
+              "correctIndex": 2,
+              "explanation": "n = massa / Mr = 36 / 18 = 2 mol."
+            },
+            {
+              "id": "ipa-3-q3",
+              "question": "Hukum yang menyatakan massa total zat sebelum reaksi sama dengan sesudah reaksi dalam sistem tertutup adalah...",
+              "options": ["Hukum Boyle", "Hukum Lavoisier", "Hukum Ohm", "Hukum Archimedes"],
+              "correctIndex": 1,
+              "explanation": "Antoine Lavoisier merumuskan Hukum Kekekalan Massa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bahasa",
+      "name": "Bahasa",
+      "nameEn": "Languages",
+      "archipelagoName": "Kepulauan Bahasa",
+      "archipelagoNameEn": "Language Archipelago",
+      "shortSummary": "Struktur paragraf, teks argumentasi, membaca kritis, serta pemahaman Bahasa Inggris.",
+      "shortSummaryEn": "Paragraph structure, argumentative writing, critical reading, and English comprehension.",
+      "grades": ["SMP", "SMA"],
+      "gradeLabel": "Kelas 7–12",
+      "gradeLabelEn": "Grades 7–12",
+      "topicCount": 12,
+      "estimatedHours": 9,
+      "coordinates": "07°48'S · 110°22'E",
+      "heroFeatured": true,
+      "heroPos": { "x": 548, "y": 228 },
+      "islandShape": "archipelago-east",
+      "cardCornerStyle": "organic-c",
+      "cardSurface": "putih",
+      "prerequisitesSummary": "Membaca teks pendek 2–3 paragraf.",
+      "prerequisitesSummaryEn": "Reading short 2–3 paragraph passages.",
+      "topics": [
+        {
+          "id": "ide-pokok-ringkasan",
+          "title": "Ide Pokok & Kalimat Efektif",
+          "titleEn": "Main Ideas & Effective Sentences",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 7–8",
+          "minutes": 10,
+          "prerequisiteIds": [],
+          "mapPos": { "x": 140, "y": 195 },
+          "summary": "Menemukan gagasan utama dalam bacaan panjang dan menyunting kalimat bertele-tele menjadi jernih.",
+          "summaryEn": "Spot central claims in longer passages and trim wordy sentences into clear prose.",
+          "videoDuration": "03:55",
+          "keyConcepts": [
+            "Ide pokok adalah inti pembahasan paragraf; kalimat lain berperan sebagai penjelas, contoh, atau data pendukung.",
+            "Kalimat efektif memiliki minimal Subjek dan Predikat yang jelas serta menghindari pengulangan makna (pleonasme).",
+            "Contoh perbaikan: 'Para siswa-siswa naik ke atas panggung' → 'Para siswa naik ke panggung'."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Perbaiki kalimat tidak efektif ini: 'Agar supaya lulus ujian, dia belajar rutin.' Kata mana yang perlu dihapus?",
+              "hint": "'Agar' dan 'supaya' memiliki makna konjungsi tujuan yang sama.",
+              "answer": "Hapus salah satu (agar atau supaya)"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "bhs-1-q1",
+              "question": "Manakah kalimat yang paling efektif?",
+              "options": [
+                "Bagi semua peserta harap berkumpul di aula.",
+                "Semua peserta harap berkumpul di aula.",
+                "Para peserta-peserta berkumpul masuk ke dalam aula.",
+                "Demi untuk ketertiban, semua peserta harap berkumpul."
+              ],
+              "correctIndex": 1,
+              "explanation": "Pilihan kedua memiliki subjek jelas tanpa kata depan ganda ('bagi') atau pengulangan makna."
+            },
+            {
+              "id": "bhs-1-q2",
+              "question": "Paragraf yang kalimat utamanya terletak di awal paragraf disebut paragraf...",
+              "options": ["Deduktif", "Induktif", "Naratif", "Deskriptif"],
+              "correctIndex": 0,
+              "explanation": "Paragraf deduktif menyajikan gagasan utama di awal lalu diikuti rincian penjelas."
+            },
+            {
+              "id": "bhs-1-q3",
+              "question": "Penggunaan kata yang hemat makna terdapat pada frasa...",
+              "options": ["Hanya sekadar", "Sangat penting sekali", "Sejak kemarin", "Maju ke depan"],
+              "correctIndex": 2,
+              "explanation": "'Sejak kemarin' tepat dan tidak pleonastis, sedangkan frasa lainnya mengulang makna yang sama."
+            }
+          ]
+        },
+        {
+          "id": "teks-argumentasi",
+          "title": "Menyusun Teks Argumentasi",
+          "titleEn": "Structuring Argumentative Texts",
+          "grade": "SMA",
+          "gradeDetail": "Kelas 10–11",
+          "minutes": 14,
+          "prerequisiteIds": ["ide-pokok-ringkasan"],
+          "mapPos": { "x": 360, "y": 150 },
+          "summary": "Membedakan fakta dan opini serta menyusun klaim yang ditopang bukti relevan.",
+          "summaryEn": "Separate verifiable facts from opinions and build claims backed by relevant evidence.",
+          "videoDuration": "05:10",
+          "keyConcepts": [
+            "Teks argumentasi terdiri dari pernyataan tesis (klaim), rangkaian argumen berbasis data, dan penegasan ulang.",
+            "Fakta dapat diverifikasi secara objektif (angka, tanggal, peristiwa), sedangkan opini memuat penilaian penulis.",
+            "Argumen yang kuat mengantisipasi sanggahan secara jujur tanpa menyerang pribadi."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Apakah kalimat 'Rata-rata curah hujan Januari naik 12% dibanding tahun lalu' termasuk fakta atau opini?",
+              "hint": "Bisakah pernyataan tersebut diperiksa melalui catatan data BMKG?",
+              "answer": "Fakta"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "bhs-2-q1",
+              "question": "Manakah pernyataan berikut yang merupakan fakta?",
+              "options": [
+                "Transportasi umum di kota ini jauh lebih nyaman daripada kendaraan pribadi.",
+                "Perpustakaan daerah mencatat 4.200 peminjaman buku selama bulan Maret.",
+                "Membaca novel seharusnya menjadi tugas wajib setiap pekan.",
+                "Film dokumenter itu terlalu panjang untuk ditonton siswa."
+              ],
+              "correctIndex": 1,
+              "explanation": "Jumlah peminjaman 4.200 buku di bulan Maret adalah data terukur yang dapat diverifikasi."
+            },
+            {
+              "id": "bhs-2-q2",
+              "question": "Bagian pembuka teks argumentasi yang memuat posisi utama penulis disebut...",
+              "options": ["Orientasi", "Tesis", "Koda", "Resolusi"],
+              "correctIndex": 1,
+              "explanation": "Tesis menyatakan sudut pandang atau klaim utama yang akan dibuktikan dalam argumen."
+            },
+            {
+              "id": "bhs-2-q3",
+              "question": "Fungsi data statistik dalam paragraf argumentasi adalah...",
+              "options": ["Memperpanjang jumlah halaman", "Menggantikan kalimat utama", "Memperkuat bukti pendukung klaim", "Membuat cerita lebih dramatis"],
+              "correctIndex": 2,
+              "explanation": "Data yang relevan meningkatkan kredibilitas klaim yang diajukan penulis."
+            }
+          ]
+        },
+        {
+          "id": "reading-inference",
+          "title": "Reading Comprehension & Inference",
+          "titleEn": "Reading Comprehension & Inference",
+          "grade": "SMA",
+          "gradeDetail": "Kelas 11–12",
+          "minutes": 15,
+          "prerequisiteIds": ["teks-argumentasi"],
+          "mapPos": { "x": 555, "y": 215 },
+          "summary": "Membaca cepat teks berbahasa Inggris dan menyimpulkan informasi tersirat dari konteks kalimat.",
+          "summaryEn": "Skim English academic texts and infer implicit meaning from contextual clues.",
+          "videoDuration": "05:25",
+          "keyConcepts": [
+            "Skimming digunakan untuk menangkap gagasan umum; scanning untuk mencari angka, nama, atau istilah spesifik.",
+            "Inference berarti menarik kesimpulan logis yang didukung petunjuk teks meski tidak ditulis secara literal.",
+            "Perhatikan kata transisi seperti 'however', 'consequently', dan 'whereas' untuk membaca arah logika penulis."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Kata transisi 'however' dalam sebuah paragraf biasanya menandakan hubungan apa?",
+              "hint": "Bandingkan kalimat sebelum dan sesudah kata tersebut.",
+              "answer": "Pertentangan atau kontras"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "bhs-3-q1",
+              "question": "In the sentence 'The harbor remained calm; however, fishermen secured their boats early', what does 'however' signal?",
+              "options": ["Cause and effect", "Contrast", "Sequence of time", "An example"],
+              "correctIndex": 1,
+              "explanation": "'However' menandai kontras antara laut yang masih tenang dan tindakan antisipasi nelayan."
+            },
+            {
+              "id": "bhs-3-q2",
+              "question": "Teknik membaca cepat untuk menemukan tanggal tertentu dalam artikel panjang disebut...",
+              "options": ["Skimming", "Scanning", "Paraphrasing", "Drafting"],
+              "correctIndex": 1,
+              "explanation": "Scanning berfokus menemukan detail spesifik seperti angka, nama, atau tanggal."
+            },
+            {
+              "id": "bhs-3-q3",
+              "question": "If a passage states 'The soil stayed cracked for four months until the November rains arrived', we can infer that...",
+              "options": [
+                "The region experienced a dry spell before November",
+                "It rained heavily every week",
+                "November is the driest month",
+                "No plants can grow in that region"
+              ],
+              "correctIndex": 0,
+              "explanation": "Tanah retak selama empat bulan hingga hujan November menunjukkan periode kering sebelumnya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ips",
+      "name": "IPS & Geografi",
+      "nameEn": "Social Studies & Geography",
+      "archipelagoName": "Kepulauan Nusantara",
+      "archipelagoNameEn": "Archipelago & Social Studies",
+      "shortSummary": "Membaca peta kontur, dinamika kependudukan, ekonomi kebutuhan, dan sejarah maritim Nusantara.",
+      "shortSummaryEn": "Reading contour maps, population dynamics, foundational economics, and maritime history.",
+      "grades": ["SMP", "SMA"],
+      "gradeLabel": "Kelas 7–11",
+      "gradeLabelEn": "Grades 7–11",
+      "topicCount": 10,
+      "estimatedHours": 7,
+      "coordinates": "05°08'S · 119°25'E",
+      "heroFeatured": false,
+      "heroPos": { "x": 450, "y": 290 },
+      "islandShape": "archipelago-south",
+      "cardCornerStyle": "organic-d",
+      "cardSurface": "pasir",
+      "prerequisitesSummary": "Arah mata angin dan pembacaan tabel sederhana.",
+      "prerequisitesSummaryEn": "Compass directions and reading simple tables.",
+      "topics": [
+        {
+          "id": "peta-kontur-skala",
+          "title": "Membaca Peta & Garis Kontur",
+          "titleEn": "Reading Maps & Contour Lines",
+          "grade": "SMP",
+          "gradeDetail": "Kelas 7–8",
+          "minutes": 11,
+          "prerequisiteIds": [],
+          "mapPos": { "x": 180, "y": 190 },
+          "summary": "Memahami komponen peta topografi, garis kontur rapat versus renggang, dan orientasi kompas.",
+          "summaryEn": "Understand topographic map components, steep vs gentle contour lines, and compass orientation.",
+          "videoDuration": "04:05",
+          "keyConcepts": [
+            "Garis kontur menghubungkan titik-titik dengan ketinggian yang sama di atas permukaan laut.",
+            "Garis kontur yang rapat menandakan lereng terjal; garis kontur yang renggang menandakan wilayah landai.",
+            "Setiap peta lengkap memuat judul, skala, orientasi arah utara, legenda, dan garis koordinat."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Jika pada peta topografi terlihat garis kontur sangat berdekatan, bagaimana bentuk permukaan tanahnya?",
+              "hint": "Semakin rapat perubahan ketinggian dalam jarak pendek, semakin curam lerengnya.",
+              "answer": "Lereng terjal atau curam"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ips-1-q1",
+              "question": "Garis kontur yang saling berjauhan (renggang) pada peta topografi menunjukkan daerah yang...",
+              "options": ["Sangat terjal", "Landai atau datar", "Berada di bawah laut", "Tidak memiliki koordinat"],
+              "correctIndex": 1,
+              "explanation": "Kontur renggang berarti perubahan ketinggian berlangsung perlahan pada wilayah yang landai."
+            },
+            {
+              "id": "ips-1-q2",
+              "question": "Bagian peta yang menjelaskan arti simbol-simbol seperti pelabuhan, jalan, dan sungai adalah...",
+              "options": ["Inset", "Legenda", "Lettering", "Garis tepi"],
+              "correctIndex": 1,
+              "explanation": "Legenda memuat keterangan seluruh simbol yang dipakai pada peta."
+            },
+            {
+              "id": "ips-1-q3",
+              "question": "Garis khayal yang membentang dari kutub utara ke kutub selatan untuk menentukan zona waktu adalah...",
+              "options": ["Garis lintang", "Garis bujur", "Garis kontur", "Garis khatulistiwa"],
+              "correctIndex": 1,
+              "explanation": "Garis bujur (meridian) membentang utara–selatan dan menjadi dasar pembagian zona waktu."
+            }
+          ]
+        },
+        {
+          "id": "permintaan-penawaran",
+          "title": "Permintaan, Penawaran & Harga",
+          "titleEn": "Demand, Supply & Market Price",
+          "grade": "SMA",
+          "gradeDetail": "Kelas 10",
+          "minutes": 14,
+          "prerequisiteIds": ["peta-kontur-skala"],
+          "mapPos": { "x": 440, "y": 165 },
+          "summary": "Memahami bagaimana perubahan harga memengaruhi jumlah barang yang diminta dan ditawarkan.",
+          "summaryEn": "Understand how price shifts affect quantities demanded and supplied in everyday markets.",
+          "videoDuration": "05:00",
+          "keyConcepts": [
+            "Hukum permintaan: saat harga naik, jumlah barang yang diminta cenderung turun (ceteris paribus).",
+            "Hukum penawaran: saat harga naik, jumlah barang yang ditawarkan produsen cenderung naik.",
+            "Harga keseimbangan terbentuk di titik perpotongan kurva permintaan dan kurva penawaran."
+          ],
+          "guidedSteps": [
+            {
+              "prompt": "Saat musim panen mangga raya tiba, pasokan di pasar meningkat tajam. Apa dampaknya terhadap harga keseimbangan?",
+              "hint": "Kurva penawaran bergeser ke kanan sementara permintaan tetap.",
+              "answer": "Harga cenderung turun"
+            }
+          ],
+          "quiz": [
+            {
+              "id": "ips-2-q1",
+              "question": "Jika harga suatu barang turun sementara faktor lain tetap, maka jumlah barang yang diminta akan...",
+              "options": ["Turun", "Tetap", "Naik", "Menjadi nol"],
+              "correctIndex": 2,
+              "explanation": "Sesuai hukum permintaan, harga dan jumlah yang diminta berhubungan terbalik."
+            },
+            {
+              "id": "ips-2-q2",
+              "question": "Titik pertemuan antara kurva permintaan dan kurva penawaran disebut...",
+              "options": ["Harga pokok", "Harga keseimbangan", "Harga maksimum", "Biaya tetap"],
+              "correctIndex": 1,
+              "explanation": "Pada harga keseimbangan (ekuilibrium), jumlah yang diminta sama dengan jumlah yang ditawarkan."
+            },
+            {
+              "id": "ips-2-q3",
+              "question": "Istilah 'ceteris paribus' dalam ilmu ekonomi berarti...",
+              "options": ["Semua harga naik bersamaan", "Faktor-faktor lain dianggap tetap", "Barang tidak terbatas", "Pasar dikuasai satu penjual"],
+              "correctIndex": 1,
+              "explanation": "Ceteris paribus mengasumsikan faktor selain harga (seperti selera dan pendapatan) tidak berubah."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
